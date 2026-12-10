@@ -20,6 +20,7 @@ extra:
 nav:
   - Home: index.md
   - About Me: about.md
+  - Projects: project.md
   - Education: education.md
   - Experience and Awards: experience.md
   - Publications: publications.md

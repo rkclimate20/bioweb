@@ -1,5 +1,7 @@
 # Workshop and Conferences
 
+- 26-27 November, 2026 | Participated in National Climate Conclave 2026 held at The Leela Palace, New Delhi | [Read my Key takeaways](https://semanticclimate.github.io/p/en/posts/NCC2026_report/)
+
 - 13 November, 2026 | Work presented as poster at 5th Symposium of the UK Interest Group on Knowledge Graphs | [Read more](https://semanticclimate.github.io/p/en/events/UK-KG2026/)
 - 14-17 September, 2026 | Conducted one day Hands-on workshop at the International Conference on Bioinformatics (InCoB), Penang, Malaysia on 14 September, 2026 | Title: “**Text to knowledge graph: unlocking science with semantic toolkits**”. [Read more](https://semanticclimate.github.io/p/en/events/InCoB2026/)
 - 27-31 July, 2026 | Participated in FsCI 2026 as the course coordinator and instructor for three days online course. Title: **E01: AI-assisted Literature Review: Building Open, Machine-Readable Literacy for Research and Education, Featuring the Semantic Climate Encyclopedia**. [Read more](https://semanticclimate.github.io/p/en/events/FSCI2026/) 
