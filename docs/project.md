@@ -89,4 +89,7 @@ An international CODATA task group developing open, FAIR-aligned tools for respo
 - [RAISE](https://github.com/semanticClimate/RAISE) : Research Assessment Intelligence & Semantic Extraction
 
 ## SWATI portal
+
 **Role:** Maintainer and developer (2023 – 2025) | National portal showcasing Indian women in science.
+
+SWATI is India's first national interactive database of women in science, technology, engineering, mathematics and medicine (STEMM). It is developed, hosted and maintained by BRIC-NIPGR and was launched in February 2024 at the Indian National Science Academy by the Principal Scientific Advisor to the Government of India, on the International Day of Women and Girls in Science. It is supported by India's national science academies and is designed to help address the gender gap in science through evidence-based policy.
