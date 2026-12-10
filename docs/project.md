@@ -8,10 +8,10 @@ Most are part of [#semanticClimate](https://semanticclimate.github.io/p/en/), an
 
 **Role:** Programme Manager (2023 – present) | [GitHub](https://github.com/semanticClimate)
 
-- Coordinate a [GitHub organisation](https://github.com/semanticClimate) of 85 repositories covering tools, teaching material, outreach and the project website.
+- Coordinate a [GitHub organisation](https://github.com/semanticClimate) of approx 90 repositories covering tools, teaching material, outreach and the project website.
 - Review contributions, manage issues and pull requests, and keep documentation and licences in order (Apache-2.0 / MIT).
 - Plan workshops, hackathons and courses and link them to the tools being built.
-- Work with partners including the Open Knowledge Foundation, The Climate Academy, CODATA India and BRIC-NIPGR.
+- Work with partners including the [Open Knowledge Foundation](https://okfn.org/en/), The Climate Academy, CODATA India and BRIC-NIPGR.
 
 ## Climate Academy Chatbot (CABot)
 
