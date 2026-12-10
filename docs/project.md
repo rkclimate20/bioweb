@@ -1,12 +1,14 @@
 # Projects
 
-Current projects and ongoing contributions. Most are part of [#semanticClimate](https://semanticclimate.github.io/p/en/), an open-source community that makes scientific and climate knowledge easier to find, read and reuse.
+## Current projects and ongoing contributions
+
+Most are part of [#semanticClimate](https://semanticclimate.github.io/p/en/), an open-source community that makes scientific and climate knowledge easier to find, read and reuse.
 
 ## Managing the semanticClimate open-source project
 
 **Role:** Programme Manager (2023 – present) | [GitHub](https://github.com/semanticClimate)
 
-- Coordinate a GitHub organisation of 85 repositories covering tools, teaching material, outreach and the project website.
+- Coordinate a [GitHub organisation](https://github.com/semanticClimate) of 85 repositories covering tools, teaching material, outreach and the project website.
 - Review contributions, manage issues and pull requests, and keep documentation and licences in order (Apache-2.0 / MIT).
 - Plan workshops, hackathons and courses and link them to the tools being built.
 - Work with partners including the Open Knowledge Foundation, The Climate Academy, CODATA India and BRIC-NIPGR.
@@ -15,7 +17,7 @@ Current projects and ongoing contributions. Most are part of [#semanticClimate](
 
 **Role:** Development, multilingual access and launch | [Try CABot](https://cabot-semanticclimate.org/)
 
-CABot is an open chatbot that answers climate questions using the Climate Academy's science and social analysis. It was built by #semanticClimate with the Open Knowledge Foundation and The Climate Academy.
+CABot is an open chatbot that answers climate questions using the Climate Academy Book written by Matthew PYE. It was built by #semanticClimate with the Open Knowledge Foundation and The Climate Academy.
 
 - Contributed to the development and testing of the chatbot (content preparation, testing, prompts, evaluation).
 - Created CABot tutorial in [English](https://schoolofdata.org/courses/how-to-build-a-responsible-ai-chatbot-using-open-technologies/)
@@ -33,6 +35,8 @@ The group works on making research that is locked in PDFs and long reports usabl
 - Open Python toolkits for literature retrieval `pygetpapers`, document processing `amilib` and entity extraction `docanalysis`.
 - Deliverables for 2026: a climate knowledge graph built from about 15,000 pages of IPCC AR6 reports, the **semanticCorpus** tool for searchable article collections with metadata, and an `encyclopedia / knowledge graph` that gives non-experts answers quickly.
 - Supports capacity building for early-career researchers and students.
+
+- work repository : [semanticlens](https://github.com/semanticClimate/semanticlens)
 
 ## CODATA Task Group OT-ViRARe (2025–2027)
 
@@ -68,7 +72,7 @@ An international CODATA task group developing open, FAIR-aligned tools for respo
 
 - Work on turning text into structured, searchable knowledge.
 - Contribute to the pipeline that retrieves papers from open repositories, extracts key information and supports rapid review. 
-- Related work includes the retrieval-augmented question-answering pipeline and the **Climate Academy Chatbot (CABot)**.
+- Related work includes the retrieval-augmented question-answering pipeline and the [Climate Academy Chatbot (CABot)](https://cabot-semanticclimate.org/).
 - Present and teach these methods at workshops and conferences, including InCoB (Malaysia), FSCI and the UK Knowledge Graphs symposium. 
     - [InCoB 2026](https://semanticclimate.github.io/p/en/events/InCoB2026/)
     - [FSCI 2026](https://semanticclimate.github.io/p/en/past-events/FSCI2026/)
@@ -78,13 +82,11 @@ An international CODATA task group developing open, FAIR-aligned tools for respo
 
 **Role:** Developer, tester and documenter
 
-| Tool | What it does |
-|---|---|---|
-| [txt2phrases](https://github.com/semanticClimate/txt2phrases) | Extracts key phrases from documents using open-source libraries |
-| [semantic_corpus](https://github.com/semanticClimate/semantic_corpus) | Creates and manages personal scientific corpora, often from open repositories |
-| [semantic_RAG](https://github.com/semanticClimate/semantic_RAG) | Climate-literature chatbot |
-| [encyclopedia](https://github.com/semanticClimate/encyclopedia) | Semantic encyclopedia |
-| [RAISE](https://github.com/semanticClimate/RAISE) | Research Assessment Intelligence & Semantic Extraction |
+- [txt2phrases](https://github.com/semanticClimate/txt2phrases) : Extracts key phrases from documents using open-source libraries
+- [semantic_corpus](https://github.com/semanticClimate/semantic_corpus) : Creates and manages personal scientific corpora, often from open repositories
+- [semantic_RAG](https://github.com/semanticClimate/semantic_RAG) : Climate-literature chatbot
+- [encyclopedia](https://github.com/semanticClimate/encyclopedia) : Semantic encyclopedia
+- [RAISE](https://github.com/semanticClimate/RAISE) : Research Assessment Intelligence & Semantic Extraction
 
 ## SWATI portal
 **Role:** Maintainer and developer (2023 – 2025) | National portal showcasing Indian women in science.

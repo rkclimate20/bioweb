@@ -5,16 +5,16 @@
     - [Climate Quest: an interactive workshop for school students](https://semanticclimate.github.io/p/en/past-events/climate_school/)
     - [A Fun Science Demonstration for School Students](https://semanticclimate.github.io/p/en/past-events/school_edu/)
     - [Workshop on Bioinformatics and Drug Design](https://semanticclimate.github.io/p/en/past-events/BIF_DD2026/)
-- Workshop organization:
+- Workshop/Tutorial organization:
     - [InCoB 2026](https://semanticclimate.github.io/p/en/events/InCoB2026/)
     - [FSCI 2026](https://semanticclimate.github.io/p/en/past-events/FSCI2026/)
     - [FSCI 2025](https://semanticclimate.github.io/p/en/past-events/FSCI2025/)
 - Internship coordination at #semanticClimate 
 - [GitHub project maintenance](https://github.com/semanticClimate) and open-source collaboration
 
-## Core Skills:
+### [Click here to explore more](https://semanticclimate.github.io/p/en/events/)
 
-### Writing, Communication and Data Analysis
+## Writing, Communication and Data Analysis
 - Published data-driven [articles](https://rkclimate20.github.io/bioweb/publications/), written [blogs](https://semanticclimate.github.io/p/en/posts/) explaining complex topics (climate, biodiversity, [AI](https://semanticclimate.github.io/p/en/posts/AI_research/), etc.) for a general audience
 - Translated technical research and datasets into clear, engaging narratives
 - Demonstrated ability to frame important global questions and communicate evidence-based insights

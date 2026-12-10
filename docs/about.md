@@ -2,7 +2,7 @@
 
 I am **Renu Kumari**, a plant biotechnologist and programme manager based in New Delhi. I work where research, open science and capacity building meet, making scientific knowledge easier to find, understand and use, especially for researchers and students.
 
-I hold a PhD in Biotechnology and have spent over 13 years at the **BRIC-National Institute of Plant Genome Research (NIPGR)**, studying plant stress biology and medicinal plants. Since 2023 my work has also focused on open knowledge infrastructure as Programme Manager of **#semanticClimate**, an open-source community that turns climate reports and scholarly literature into structured, searchable knowledge.
+I hold a PhD in Biotechnology and have spent over 13 years at the **BRIC-National Institute of Plant Genome Research (NIPGR)**, studying plant stress biology and medicinal plants. Since 2023 my work has also focused on open knowledge infrastructure as Programme Manager of **[#semanticClimate](https://semanticclimate.github.io/p/en/)**, an open-source community that turns climate reports and scholarly literature into structured, searchable knowledge.
 
 ## What I do
 

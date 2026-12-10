@@ -5,18 +5,16 @@
 </div>
 
 
-
-# Welcome
-
 I am **Renu Kumari**, a plant biotechnologist and programme manager in New Delhi, working on open science, capacity building and making research knowledge accessible to everyone.
 
 This site brings together my work across research, open-source projects and international collaboration:
 
 - [**About Me**](about/): who I am and what I do
 - [**Projects**](projects/): semanticClimate, CABot, knowledge graphs, open tools, FORCE11 and CODATA groups
+- [**Skills**](skills/)
 - [**Experience and Awards**](experience/): Positions at NIPGR and semanticClimate
 - [**Publications**](publications/): research papers, reviews and open-science outputs
 - [**Outreach**](workshop/): workshops, courses and conferences I have organised or taught
-- [**Contact**](contact/): for connection
+- [**Contact**](contact/)
 
 Thank you for visiting.
